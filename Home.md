@@ -20,7 +20,7 @@ ZapIt is an advanced MQTT client made for the modern age. It allows you to conne
 
 ## User manual
 
-1. [Interface](./pages/Interface.md)
-2. [Workspaces](./pages/Workspaces.md)
-3. [Adding and connecting to a server](./pages/Servers.md)
-4. [Topic subscribing and messaging](./pages/Topics.md)
+1. [Interface](pages/Interface.md)
+2. [Workspaces](pages/Workspaces.md)
+3. [Adding and connecting to a server](pages/Servers.md)
+4. [Topic subscribing and messaging](pages/Topics.md)
